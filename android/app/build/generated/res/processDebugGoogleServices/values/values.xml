@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_web_client_id" translatable="false">148958551131-j07pq5tpt16cmhv8ldnim141oalls1n7.apps.googleusercontent.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">148958551131</string>
+    <string name="google_api_key" translatable="false">AIzaSyDOrfMyWJLJQrgrZD30McXTrXd5biSugFc</string>
+    <string name="google_app_id" translatable="false">1:148958551131:android:5925f41ab8c6e9d31eb37e</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDOrfMyWJLJQrgrZD30McXTrXd5biSugFc</string>
+    <string name="google_storage_bucket" translatable="false">fitwithme-3e2d9.firebasestorage.app</string>
+    <string name="project_id" translatable="false">fitwithme-3e2d9</string>
+</resources>
