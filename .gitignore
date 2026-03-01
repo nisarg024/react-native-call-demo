@@ -1,1 +1,13 @@
 node_modules
+
+# android
+android/build/
+android/app/build/
+android/.gradle/
+
+# ios
+ios/build/
+
+# misc
+*.log
+.DS_Store
